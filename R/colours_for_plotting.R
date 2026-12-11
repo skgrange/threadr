@@ -37,6 +37,16 @@ colours_ggpubr <- function() c(
 
 #' @rdname colour_byzantine_blue
 #' @export
+colours_ggpubr_extended <- function() {
+  c(
+    "#00AFBB", "#E7B800", "#FC4E07", "#868686FF", "#BB6A00", "#2B5C8F","#7A4988",
+    "#2E7D5B", "#4A89AA"
+  )
+}
+
+
+#' @rdname colour_byzantine_blue
+#' @export
 colours_plotly <- function() {
   c(
     "#1f77b4", "#ff7f0e", "#2ca02c", "#d62728", "#9467bd", "#8c564b", "#e377c2",

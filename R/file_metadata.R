@@ -37,7 +37,7 @@ file_metadata <- function(file, progress = FALSE) {
     fs::path_expand() %>% 
     purrr::map(
       purrr::in_parallel(
-        function(x) 
+        \ (x) 
         file_metadata_worker(x),
         file_metadata_worker = file_metadata_worker,
         str_to_underscore = str_to_underscore
@@ -46,7 +46,7 @@ file_metadata <- function(file, progress = FALSE) {
     ) %>% 
     purrr::list_rbind() %>% 
     as_tibble() %>% 
-    mutate(across(everything(), ~type.convert(., as.is = TRUE))) %>% 
+    mutate(across(everything(), \(x) type.convert(x, as.is = TRUE))) %>% 
     mutate(
       across(
         dplyr::matches("date"), 

@@ -7,6 +7,7 @@
 \alias{colour_inferno_orange}
 \alias{colour_inferno_peach}
 \alias{colours_ggpubr}
+\alias{colours_ggpubr_extended}
 \alias{colours_plotly}
 \title{Functions to access common colours used for plotting.}
 \usage{
@@ -21,6 +22,8 @@ colour_inferno_orange()
 colour_inferno_peach()
 
 colours_ggpubr()
+
+colours_ggpubr_extended()
 
 colours_plotly()
 }
